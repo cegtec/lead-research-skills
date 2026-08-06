@@ -1,6 +1,6 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
-  "name": "cegtec",
+  "name": "research-agent-net",
   "description": "Plugins by cegtec — GTM and research tooling for Claude Code.",
   "owner": {
     "name": "cegtec",

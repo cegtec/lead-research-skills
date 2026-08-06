@@ -8,7 +8,7 @@ Backed by [research-agent.net](https://research-agent.net) — a hosted research
 
 ```
 /plugin marketplace add locagoi/research-agent-plugin
-/plugin install research-agent@cegtec
+/plugin install research-agent@research-agent-net
 ```
 
 Claude Code prompts for your API key at install. Get one at [research-agent.net](https://research-agent.net) — new accounts include free credits. The key is stored in your OS keychain, not in any settings file.
