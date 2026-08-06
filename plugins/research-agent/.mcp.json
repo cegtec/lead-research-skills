@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "research-agent": {
+      "type": "http",
+      "url": "https://research-agent.net/mcp/",
+      "headers": {
+        "X-API-Key": "${user_config.api_key}"
+      }
+    }
+  }
+}

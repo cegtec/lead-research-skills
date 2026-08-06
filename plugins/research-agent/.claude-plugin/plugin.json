@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "research-agent",
+  "displayName": "Research Agent",
+  "version": "0.1.0",
+  "description": "Deep-web company research, lead enrichment and ICP qualification inside Claude Code. Backed by research-agent.net.",
+  "author": {
+    "name": "cegtec",
+    "email": "info@cegtec.net",
+    "url": "https://research-agent.net"
+  },
+  "homepage": "https://research-agent.net",
+  "repository": "https://github.com/locagoi/research-agent-plugin",
+  "license": "MIT",
+  "keywords": [
+    "research",
+    "b2b",
+    "enrichment",
+    "icp",
+    "buying-signals",
+    "prospecting"
+  ],
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "Research Agent API key",
+      "description": "Your API key from https://research-agent.net (starts with ra1_). New accounts include free credits.",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}
