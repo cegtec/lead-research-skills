@@ -4,7 +4,6 @@
   "description": "Plugins by cegtec — GTM and research tooling for Claude Code.",
   "owner": {
     "name": "cegtec",
-    "email": "info@cegtec.net",
     "url": "https://research-agent.net"
   },
   "plugins": [
@@ -12,7 +11,7 @@
       "name": "research-agent",
       "source": "./plugins/research-agent",
       "displayName": "Research Agent",
-      "description": "Deep-web company research, lead enrichment and ICP qualification inside Claude Code. Backed by research-agent.net.",
+      "description": "Company lists, decision makers and deep-web research for B2B sales (DACH first), inside Claude Code. Backed by research-agent.net.",
       "category": "research",
       "tags": [
         "research",
@@ -20,7 +19,8 @@
         "gtm",
         "lead-enrichment",
         "web-search",
-        "prospecting"
+        "prospecting",
+        "lead-lists"
       ],
       "keywords": [
         "research",
@@ -32,11 +32,10 @@
       ],
       "author": {
         "name": "cegtec",
-        "email": "info@cegtec.net",
         "url": "https://research-agent.net"
       },
       "homepage": "https://research-agent.net",
-      "repository": "https://github.com/locagoi/research-agent-plugin",
+      "repository": "https://github.com/cegtec/research-agent-plugin",
       "license": "MIT"
     }
   ]
