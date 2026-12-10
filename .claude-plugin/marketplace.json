@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
   "name": "research-agent-net",
-  "description": "Plugins by cegtec — GTM and research tooling for Claude Code.",
+  "description": "Plugins by cegtec: GTM and research tooling for Claude Code.",
   "owner": {
     "name": "cegtec",
     "url": "https://research-agent.net"
@@ -35,7 +35,7 @@
         "url": "https://research-agent.net"
       },
       "homepage": "https://research-agent.net",
-      "repository": "https://github.com/cegtec/research-agent-plugin",
+      "repository": "https://github.com/cegtec/lead-research-skills",
       "license": "MIT"
     }
   ]

@@ -2,20 +2,20 @@
 
 Company lists, decision makers and deep-web research for B2B sales (DACH first), inside Claude Code.
 
-Backed by [research-agent.net](https://research-agent.net) — a hosted research API. The plugin connects Claude Code to it over MCP and adds skills that know how to use it well.
+Backed by [research-agent.net](https://research-agent.net), a hosted research API. The plugin connects Claude Code to it over MCP and adds skills that know how to use it well.
 
 ## Install
 
 ```
-/plugin marketplace add cegtec/research-agent-plugin
+/plugin marketplace add cegtec/lead-research-skills
 /plugin install research-agent@research-agent-net
 ```
 
-Claude Code prompts for your API key at install. Get one at [research-agent.net](https://research-agent.net/?utm_source=github&utm_medium=repo&utm_campaign=research-agent-plugin). The key is stored in your OS keychain, not in any settings file.
+Claude Code prompts for your API key at install. Get one at [research-agent.net](https://research-agent.net/?utm_source=github&utm_medium=repo&utm_campaign=lead-research-skills). The key is stored in your OS keychain, not in any settings file.
 
 ## What you get
 
-**Skills** — invoke with `/research-agent:<name>` or just describe the task and Claude picks one:
+**Skills:** invoke with `/research-agent:<name>` or just describe the task and Claude picks one:
 
 | Skill | What it does |
 |---|---|
@@ -47,7 +47,7 @@ find 50 European payroll SaaS companies and enrich them
 
 ## Cost
 
-Credits — 1 credit for most operations, more for deep or premium-model research runs. Counts (`pool_count`) and masked contacts (`pool_contacts`) are free; lists bill only confirmed or delivered rows; `reveal_contacts` bills 1 credit per contact that delivers an address. The skills quote the cost before anything expensive and check your balance before batches. `check_credits` shows your balance any time.
+Credits: 1 credit for most operations, more for deep or premium-model research runs. Counts (`pool_count`) and masked contacts (`pool_contacts`) are free; lists bill only confirmed or delivered rows; `reveal_contacts` bills 1 credit per contact that delivers an address. The skills quote the cost before anything expensive and check your balance before batches. `check_credits` shows your balance any time.
 
 ## Configuration
 
@@ -59,17 +59,17 @@ Change it later via `/plugin` → Research Agent → Configure.
 
 ## Troubleshooting
 
-**"No API key provided"** — the key was not saved or is empty. Reconfigure via `/plugin`.
+**"No API key provided"**: the key was not saved or is empty. Reconfigure via `/plugin`.
 
-**401 / 403** — the key is invalid or revoked. Generate a new one at research-agent.net.
+**401 / 403**: the key is invalid or revoked. Generate a new one at research-agent.net.
 
-**"Insufficient credits"** — top up in the dashboard.
+**"Insufficient credits"**: top up in the dashboard.
 
-**Tools not appearing** — run `/reload-plugins`, or restart Claude Code. Changes to `.mcp.json` need a reload.
+**Tools not appearing**: run `/reload-plugins`, or restart Claude Code. Changes to `.mcp.json` need a reload.
 
 ## Links
 
-- [research-agent.net](https://research-agent.net/?utm_source=github&utm_medium=repo&utm_campaign=research-agent-plugin)
+- [research-agent.net](https://research-agent.net/?utm_source=github&utm_medium=repo&utm_campaign=lead-research-skills)
 - [API docs](https://research-agent.net/api-docs)
 
 MIT licensed.
