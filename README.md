@@ -1,4 +1,4 @@
-# Research Agent — give your agents better data
+# Lead Research Skills: company lists, decision makers and B2B research for Claude Code, Codex and Cursor
 
 Company lists, decision makers and sourced web research for B2B sales, as an MCP server your agent can call.
 Coverage is strongest in Germany, Austria and Switzerland (DACH).
@@ -6,36 +6,44 @@ Coverage is strongest in Germany, Austria and Switzerland (DACH).
 Runs in any MCP client: Claude Code, Claude Desktop, ChatGPT, Cursor and others.
 This repo ships a ready-made **Claude Code plugin** (MCP connection + skills); other clients connect to the same endpoint.
 
-## Quickstart (5 minutes)
+## Start here
 
-**1. Get an API key** at [research-agent.net](https://research-agent.net/?utm_source=github&utm_medium=repo&utm_campaign=research-agent-plugin). Keys start with `ra1_`.
+1. **Sign up for Research Agent** (400 credits on sign-up): [research-agent.net](https://research-agent.net/?utm_source=github&utm_medium=repo&utm_campaign=lead-research-skills). Copy your API key (starts with `ra1_`).
+2. **Connect your agent.**
 
-**2a. Claude Code** — install the plugin, paste the key when asked (it goes to your OS keychain):
+   **Claude Code** (paste the key when asked; it goes to your OS keychain)
+   ```
+   /plugin marketplace add cegtec/lead-research-skills
+   /plugin install research-agent@research-agent-net
+   ```
+   **Codex** (`~/.codex/config.toml`, key in the env var `RESEARCH_AGENT_KEY`)
+   ```toml
+   [mcp_servers.research-agent]
+   url = "https://research-agent.net/mcp/"
+   env_http_headers = { "X-API-Key" = "RESEARCH_AGENT_KEY" }
+   ```
+   **Cursor** (`.cursor/mcp.json`)
+   ```json
+   { "mcpServers": { "research-agent": { "type": "http", "url": "https://research-agent.net/mcp/", "headers": { "X-API-Key": "ra1_your_key" } } } }
+   ```
+   **Any other MCP client:** add a remote HTTP server.
+   ```json
+   {
+     "mcpServers": {
+       "research-agent": {
+         "type": "http",
+         "url": "https://research-agent.net/mcp/",
+         "headers": { "X-API-Key": "ra1_your_key" }
+       }
+     }
+   }
+   ```
+3. **First command:** ask in plain words.
+   ```
+   How many metal fabrication companies with 20-200 employees are there in Bavaria?
+   ```
 
-```
-/plugin marketplace add cegtec/research-agent-plugin
-/plugin install research-agent@research-agent-net
-```
-
-**2b. Any other MCP client** — add a remote HTTP server:
-
-```json
-{
-  "mcpServers": {
-    "research-agent": {
-      "type": "http",
-      "url": "https://research-agent.net/mcp/",
-      "headers": { "X-API-Key": "ra1_your_key" }
-    }
-  }
-}
-```
-
-**3. Ask in plain words:**
-
-```
-How many metal fabrication companies with 20-200 employees are there in Bavaria?
-```
+For outbound on the lists (sequences, sending, replies), connect GTM GOAT: Free plan with 2,000 credits, [app.cegtec.net/register](https://app.cegtec.net/register?utm_source=github&utm_medium=repo&utm_campaign=lead-research-skills).
 
 ## Example
 
@@ -54,7 +62,7 @@ reveal_contacts → price preview: at most 12 credits (only contacts with an add
 |----------------------------|----------------------|-----------|-------------------|---------------|
 | Alpenblech Metallbau GmbH  | alpenblech.example   | confirmed | Anna Beispiel     | valid         |
 | Donautal Stahlform GmbH    | donautal.example     | confirmed | Jonas Muster      | catch_all     |
-| Isarwerk Feinblech KG      | isarwerk.example     | flagged   | –                 | –             |
+| Isarwerk Feinblech KG      | isarwerk.example     | flagged   | none              | none          |
 ```
 
 Every confirmed row carries its source URLs, so you can check why a company is on the list.
@@ -81,7 +89,7 @@ See [plugins/research-agent](./plugins/research-agent) for the skills, configura
 
 ## Hosted service
 
-The tools run on the hosted Research Agent service. Plans and pricing: [research-agent.net](https://research-agent.net/?utm_source=github&utm_medium=repo&utm_campaign=research-agent-plugin).
-Questions and bugs: [open an issue](https://github.com/cegtec/research-agent-plugin/issues).
+The tools run on the hosted Research Agent service. Plans and pricing: [research-agent.net](https://research-agent.net/?utm_source=github&utm_medium=repo&utm_campaign=lead-research-skills).
+Questions and bugs: [open an issue](https://github.com/cegtec/lead-research-skills/issues).
 
 MIT licensed · maintained by cegtec
